@@ -73,11 +73,5 @@ I'm a software developer from Egypt. I build C# applications and APIs, and I exp
 - **[Home Care Nursing Service System](https://github.com/ayaayman1234/NXT23_AST4_SWD5_S3_HomeCare)**: a software development project built with a team in C#.
 - **Egyptian Smart Judicial Platform**: an AI-powered platform for managing judicial cases digitally (private repository, team project in C#).
 
-<br/>
 
-## Activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MalakKhalid114&show_icons=true&hide_border=true&bg_color=1B1A3A&title_color=A78BFA&icon_color=FFB4A2&text_color=E9E5FF"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MalakKhalid114&layout=compact&hide_border=true&bg_color=1B1A3A&title_color=A78BFA&text_color=E9E5FF"/>
-</p>
