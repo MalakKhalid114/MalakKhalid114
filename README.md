@@ -5,7 +5,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-A78BFA?style=for-the-badge&logo=linkedin&logoColor=1B1A3A)](https://linkedin.com/in/www.linkedin.com/in/https://www.linkedin.com/in/malak-khalid-9b71992a7/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A78BFA?style=for-the-badge&logo=linkedin&logoColor=1B1A3A)](https://www.linkedin.com/in/malak-khalid-9b71992a7)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FFB4A2?style=for-the-badge&logo=googlechrome&logoColor=1B1A3A)](https://malakkhalid114.github.io)
 [![Email](https://img.shields.io/badge/Email-9BE7C4?style=for-the-badge&logo=gmail&logoColor=1B1A3A)](mailto:malakkhalid0114@gmail.com)
 
